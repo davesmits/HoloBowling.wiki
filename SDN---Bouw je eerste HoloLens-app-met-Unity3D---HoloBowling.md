@@ -1,6 +1,5 @@
-SDN - Bouw je eerste HoloLens app met Unity3D - HoloBowling
+Handige linkjes:
 
-Linkjes
 * [HoloToolkit Unity GIT Repo](https://github.com/Microsoft/HoloToolkit-Unity)
 * [HoloToolkit Package](http://holotoolkit.azurewebsites.net/)
 
