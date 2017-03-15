@@ -1,5 +1,8 @@
 Handige linkjes:
 
+* [Microsoft - Install The Tools](https://developer.microsoft.com/en-us/windows/mixed-reality/install_the_tools)
+* [Microsoft - Holographic Academy](https://developer.microsoft.com/en-us/windows/holographic/academy)
+
 * [HoloToolkit Unity GIT Repo](https://github.com/Microsoft/HoloToolkit-Unity)
 * [HoloToolkit Package](http://holotoolkit.azurewebsites.net/)
 
